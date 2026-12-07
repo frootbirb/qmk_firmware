@@ -4,16 +4,23 @@
 // ---------------------- Handle fancy lighting ---------------------- //
 
 #ifdef RGBLIGHT_ENABLE
+#define HSV_BEIGE 129, 34, 196
 const rgblight_segment_t PROGMEM win_lightlayer[] = RGBLIGHT_LAYER_SEGMENTS(
-	{0, 6, HSV_CYAN}
+	{0, 6, HSV_BEIGE}
 );
 
 const rgblight_segment_t PROGMEM mac_lightlayer[] = RGBLIGHT_LAYER_SEGMENTS(
-	{0, 6, HSV_WHITE}
+	{0, 1, HSV_RED},
+	{1, 1, HSV_ORANGE},
+	{2, 1, HSV_YELLOW},
+    {3, 1, HSV_GREEN},
+	{4, 1, HSV_BLUE},
+	{5, 1, HSV_PURPLE}
 );
 
 const rgblight_segment_t PROGMEM caps_lightlayer[] = RGBLIGHT_LAYER_SEGMENTS(
-	{0, 6, HSV_RED}
+	{0, 1, HSV_PINK},
+	{5, 1, HSV_PINK}
 );
 
 // Now define the array of layers. Later layers take precedence
