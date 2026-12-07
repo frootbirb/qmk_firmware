@@ -41,9 +41,9 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
 
 	[SYM] = LAYOUT_ortho_5x15(
 		QK_BOOT, _______, _______, _______, _______, _______, _______, _______, _______, _______, _______, _______, _______, _______, _______,
-		_______, KC_6,    KC_7,    KC_8,    KC_9,    KC_0,    _______, _______, _______, KC_PERC, KC_UNDS, KC_AT,   KC_HASH, KC_DLR,  _______,
+		_______, KC_6,    KC_7,    KC_8,    KC_9,    KC_0,    _______, _______, _______, KC_CIRC, KC_UNDS, KC_AT,   KC_HASH, KC_DLR,  _______,
 		_______, KC_TILD, KC_QUES, KC_EXLM, KC_SLSH, KC_AMPR, _______, _______, _______, KC_PIPE, KC_LPRN, KC_RPRN, KC_LBRC, KC_RBRC, KC_GRV,
-		_______, KC_PLUS, KC_MINS, KC_ASTR, KC_BSLS, KC_EQL,  _______, _______, _______, KC_CIRC, KC_LCBR, KC_RCBR, KC_LT,   KC_GT,   _______,
+		_______, KC_PLUS, KC_MINS, KC_ASTR, KC_BSLS, KC_EQL,  _______, _______, _______, KC_PERC, KC_LCBR, KC_RCBR, KC_LT,   KC_GT,   _______,
 		_______, _______, _______, _______, _______, _______, _______, _______, _______, _______, _______, _______, _______, _______, _______
 	),
 
